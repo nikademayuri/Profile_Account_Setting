@@ -1,0 +1,34 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.main-content {
+  flex: 1;
+  background: #f5f6fa;
+  overflow-y: auto;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f7faff;
+}
+
+.sidebar {
+  width: 215px;
+  height: 100vh;    /* Full height, no scroll */
+  position: static; /* Remove 'fixed' */
+}
+
+.main-content {
+  flex: 1;
+  padding: 40px 36px 24px 36px;
+  overflow: auto;   /* If content exceeds screen */
+  background: #f7faff;
+}

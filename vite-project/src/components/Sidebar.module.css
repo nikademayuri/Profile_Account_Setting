@@ -1,0 +1,148 @@
+.sidebar {
+  width: 250px;
+  background: #1e1e1e;
+  color: #fff;
+  height: 95vh;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.logoBox {
+  background: #6c63ff;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  display: inline-block;
+}
+.logo span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+.logo p {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  background: #2a2a2a;
+  border-radius: 8px;
+  padding: 5px 10px;
+  margin-bottom: 20px;
+}
+.searchBox input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: white;
+  margin-left: 10px;
+  outline: none;
+}
+.icon {
+  font-size: 16px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.menu li {
+  display: flex;
+  align-items: center;
+  padding: 12px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.menu li:hover {
+  background: #333;
+}
+.menu li span {
+  margin-left: 12px;
+}
+
+.bottom {
+  margin-top: auto;
+}
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+.logout:hover {
+  background: #333;
+}
+
+.toggle {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Toggle switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+}
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #888;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+input:checked + .slider {
+  background-color: #6c63ff;
+}
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
+
+.sidebarLogo {
+  font-size: 2.0rem;
+  font-weight: 700;
+  color: #2070f3;               /* Nearly matches Figma blue */
+  letter-spacing: -0.02em;
+  margin-bottom: 38px;
+  margin-left: 4px;
+  line-height: 1.1;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
